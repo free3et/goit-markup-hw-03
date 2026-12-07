@@ -1,11 +1,11 @@
-# goit-markup-hw-02
+# goit-markup-hw-03
 
 Верстка та оформлення макета WebStudio за допомогою CSS
 
 ## Структура проєкту
 
 ```
-goit-markup-hw-02/
+goit-markup-hw-03/
 ├── css/
 │   ├── common.css
 │   ├── features.css
@@ -27,7 +27,7 @@ goit-markup-hw-02/
 │   ├── team-3.jpg
 │   └── team-4.jpg
 ├── .gitignore
-├── .prettierrc
+├── .prettierrc.json
 ├── index.html
 └── README.md
 ```
