@@ -1,0 +1,24 @@
+.hero {
+    background-color: var(--navy-900);
+}
+
+.hero-title {
+    color: var(--white);
+    font-size: 56px;
+    line-height: 1.07;
+    letter-spacing: 0.02em;
+    text-align: center;
+}
+
+.hero-button {
+    background-color: var(--brand);
+    color: var(--white);
+    line-height: 1.5;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+}
+
+.hero-button:focus,
+.hero-button:hover {
+    background-color: var(--brand-pressed);
+}

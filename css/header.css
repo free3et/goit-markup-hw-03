@@ -1,0 +1,23 @@
+.header-logo {
+    color: var(--navy-900);
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--navy-900);
+}
+
+.contacts {
+    font-style: normal;
+}
+
+.contacts-link {
+    color: var(--gray-700);
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.contacts-link:hover,
+.contacts-link:focus {
+    color: var(--indigo-600);
+}

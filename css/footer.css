@@ -1,0 +1,11 @@
+.page-footer {
+    background-color: var(--navy-900);
+}
+
+.footer-logo {
+    color: var(--indigo-50);
+}
+
+.footer-text {
+    color: var(--indigo-50);
+}
