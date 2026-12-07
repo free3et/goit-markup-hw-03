@@ -78,6 +78,11 @@ img {
     color: var(--navy-900);
 }
 
+/* vertical gap below a section title */
+.section-title {
+    margin-bottom: 72px;
+}
+
 /* h3 title */
 .page-subtitle {
     font-weight: 500;
@@ -85,6 +90,11 @@ img {
     line-height: 1.2;
     letter-spacing: 0.02em;
     color: var(--navy-900);
+}
+
+/* vertical gap below an item title */
+.item-title {
+    margin-bottom: 8px;
 }
 
 .logo {
