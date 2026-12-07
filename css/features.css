@@ -10,7 +10,3 @@
 .features-item {
     flex-basis: calc((100% - 72px) / 4);
 }
-
-.features-item .page-subtitle {
-    margin-bottom: 8px;
-}
