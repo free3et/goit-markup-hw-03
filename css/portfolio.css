@@ -15,5 +15,7 @@
 
 .portfolio-item-content {
     border-bottom: 1px solid var(--accent-subtle);
+    border-left: 1px solid var(--accent-subtle);
+    border-right: 1px solid var(--accent-subtle);
     padding: 32px 16px;
 }
